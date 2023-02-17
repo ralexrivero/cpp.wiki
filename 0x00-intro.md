@@ -80,4 +80,6 @@ flowchart LR
 
 Para construir un diagrama de flujo, se sigue una serie de reglas y convenciones, como por ejemplo, el uso de flechas para indicar la dirección del flujo, la utilización de símbolos bien definidos y la organización clara de los diferentes símbolos y ramas del algoritmo.
 
+Es mucho más fácil entender un algoritmo mediante un diagrama de flujo que mediante un texto.
+
 > 💡 *Los diagramas de flujo son una herramienta gráfica que se utiliza para representar la secuencia de pasos de un algoritmo. Permiten visualizar de manera clara y sencilla el flujo de control de un algoritmo y son una ayuda visual para el diseño, la comprensión y la comunicación de algoritmos.*
