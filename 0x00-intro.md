@@ -36,42 +36,42 @@ Un diagrama de flujo consta de símbolos y flechas que representan las diferente
 
 ### Simbolos
 
-- `Inicio/Fin`: inicio o el final del algoritmo
+#### `Inicio/Fin`: inicio o el final del algoritmo
 
 ```mermaid
 flowchart LR
   A((Inicio))
 ```
 
-- `Proceso`: operación o tarea que se debe realizar
+#### `Proceso`: operación o tarea que se debe realizar
 
 ```mermaid
 flowchart LR
   B(Proceso)
 ```
 
-- `Decisión`: una condición que se evalúa y que lleva a diferentes ramas del algoritmo
+#### `Decisión`: una condición que se evalúa y que lleva a diferentes ramas del algoritmo
 
 ```mermaid
 flowchart LR
   C{Decisión}
 ```
 
-- `Entrada`: datos que se ingresan al algoritmo
+#### `Entrada`: datos que se ingresan al algoritmo
 
 ```mermaid
 flowchart LR
   D[/Entrada/]
 ```
 
-- `Salida`: datos que se obtienen del algoritmo
+#### `Salida`: datos que se obtienen del algoritmo
 
 ```mermaid
 flowchart LR
   E[\Salida\]
 ```
 
-- `Conector`: une los diferentes símbolos del diagrama
+#### `Conector`: une los diferentes símbolos del diagrama
 
 ```mermaid
 flowchart LR
