@@ -40,14 +40,14 @@ Un diagrama de flujo consta de símbolos y flechas que representan las diferente
 
 ```mermaid
 flowchart LR
-  A((Inicio)) --> Z((Fin))
+  A((Inicio))
 ```
 
 - `Proceso`: operación o tarea que se debe realizar
 
 ```mermaid
 flowchart LR
-  B[(Proceso)]
+  B(Proceso)
 ```
 
 - `Decisión`: una condición que se evalúa y que lleva a diferentes ramas del algoritmo
@@ -75,7 +75,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  -->
+  A --> B
 ```
 
 Para construir un diagrama de flujo, se sigue una serie de reglas y convenciones, como por ejemplo, el uso de flechas para indicar la dirección del flujo, la utilización de símbolos bien definidos y la organización clara de los diferentes símbolos y ramas del algoritmo.
