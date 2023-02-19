@@ -6,4 +6,4 @@
 
 [docker](https://hub.docker.com/r/ralexrivero/cpp)
 
-[intro](./wiki/0x00-intro.md)
+[intro](./0x00-intro.md)
