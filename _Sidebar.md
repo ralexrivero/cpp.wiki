@@ -4,4 +4,4 @@
 - [website](https://ralexrivero.github.io/cpp/)
 - [docker](https://hub.docker.com/r/ralexrivero/cpp)
 
-- [intro](https://ralexrivero.github.io/cpp/intro)
+- [intro](./wiki/intro.md)
