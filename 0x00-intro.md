@@ -83,3 +83,68 @@ Para construir un diagrama de flujo, se sigue una serie de reglas y convenciones
 Es mucho más fácil entender un algoritmo mediante un diagrama de flujo que mediante un texto.
 
 > 💡 *Los diagramas de flujo son una herramienta gráfica que se utiliza para representar la secuencia de pasos de un algoritmo. Permiten visualizar de manera clara y sencilla el flujo de control de un algoritmo y son una ayuda visual para el diseño, la comprensión y la comunicación de algoritmos.*
+
+### Codigo en c++
+
+```cpp
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    int a, b, c;
+    cout << "Ingrese el primer numero: ";
+    cin >> a;
+    cout << "Ingrese el segundo numero: ";
+    cin >> b;
+    cout << "Ingrese el tercer numero: ";
+    cin >> c;
+    if (a > b && a > c)
+    {
+        cout << "El numero mayor es: " << a << endl;
+    }
+    else if (b > a && b > c)
+    {
+        cout << "El numero mayor es: " << b << endl;
+    }
+    else
+    {
+        cout << "El numero mayor es: " << c << endl;
+    }
+    return 0;
+}
+```
+
+## Estructura secuencial
+
+La **estructura secuencial** es la forma más simple de estructurar un algoritmo. En esta estructura, las instrucciones se ejecutan una tras otra, en el orden en que se encuentran escritas.
+
+```mermaid
+---
+title: Estructura secuencial
+---
+flowchart LR
+
+A((Inicio))-->B
+B(Paso 1)-->C
+C(Paso 2)-->D
+D((Fin))
+```
+
+Por ejemplo un algoritmo que calcule el el área de un rectángulo, se puede estructurar de la siguiente forma:
+
+```mermaid
+---
+title: Area de un rectangulo
+---
+flowchart LR
+
+A((Inicio))-->B
+B(Leer base)-->C
+C(Leer altura)-->D
+D(Calcular area)-->E
+E(Mostrar area)-->F
+F((Fin))
+```
+
